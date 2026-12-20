@@ -1,15 +1,15 @@
 
-Movie Manager
+## Movie Manager
 
 A movie management application built with Python and Streamlit. The application uses the Movies API to retrieve movie information and stores movie records in an SQLite database.
 
-About
+### About
 
 Movie Manager is a simple application that allows users to manage movie information through an interactive web interface.
 
 It connects to an external API to retrieve movie details and uses SQLite to store and manage movie records.
 
-Features
+### Features
 
 * Insert movies by ID.
 * Insert movies by name.
@@ -20,7 +20,7 @@ Features
 * Retrieve movie information from an external API.
 * Store movie data in an SQLite database.
 
-Technologies Used
+### Technologies Used
 
 * Python
 * Streamlit
@@ -28,7 +28,7 @@ Technologies Used
 * Requests
 * Movies API
 
-Database Structure
+### Database Structure
 
 The application uses a movies table with the following fields:
 
@@ -38,13 +38,13 @@ The application uses a movies table with the following fields:
 * Country
 * IMDb Rating
 
-Installation
+### Installation
 
 Install the required libraries:
 ```bash
 pip install streamlit requests
 ```
-How to Run
+### How to Run
 
 Run the application using Streamlit:
 ```bash
@@ -52,7 +52,7 @@ streamlit run app_movie.py
 ```
 The application uses MoviesData.db to store movie information.
 
-Project Structure
+### Project Structure
 ```plaint text
 Movie_API/
 │
